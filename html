@@ -1,125 +1,91 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
-<meta charset="utf-8">
-<title>Happy farewell 🌅</title>
-<meta name="claude:search" content="A dreamy sunset-themed farewell page for a coworker leaving for a new job. It shows a heartfelt goodbye message signed by Diana and a gallery of polaroid photos where memories can be added. Looks like a digital farewell card or memory scrapbook.">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&family=Caveat:wght@500;600&family=Nunito:wght@400;600&display=swap" rel="stylesheet">
-<style>
-:root{
-  --night:#1f1533; --plum:#3a2250; --rose:#c9577a; --apricot:#f4a37a; --gold:#fbd38d; --paper:#fff6ec; --ink:#3a2250;
-  --serif:"Cormorant Garamond",Georgia,serif; --hand:"Caveat","Segoe Script",cursive; --sans:"Nunito",system-ui,sans-serif;
-  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
-}
-html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
-*,*::before,*::after{box-sizing:inherit}
-body{margin:0;background:var(--night);color:var(--paper);font-family:var(--sans);line-height:1.7;overflow-x:hidden}
-:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-
-/* hero */
-.hero{position:relative;min-height:100vh;min-height:100svh;display:grid;place-items:center;text-align:center;padding:6rem 1.5rem 9rem;
-  background:linear-gradient(180deg,#2a1a45 0%,#6b2f6a 38%,#c9577a 66%,#f4a37a 88%,#fbd38d 100%);overflow:hidden}
-.sun{position:absolute;left:50%;bottom:-130px;width:min(70vw,420px);aspect-ratio:1;transform:translateX(-50%);border-radius:50%;
-  background:radial-gradient(circle,#fff1c9 0 45%,#fbd38d 62%,rgba(251,211,141,0) 72%);animation:glow 6s ease-in-out infinite alternate}
-@keyframes glow{from{transform:translateX(-50%) scale(1)}to{transform:translateX(-50%) scale(1.06)}}
-.star{position:absolute;width:3px;height:3px;border-radius:50%;background:#fff;opacity:.7}
-.hero h1{position:relative;font-family:var(--serif);font-style:italic;font-weight:600;font-size:clamp(2.6rem,9vw,5.8rem);line-height:1.05;margin:0 0 1rem;text-shadow:0 2px 30px rgba(31,21,51,.45)}
-.hero p{position:relative;font-family:var(--hand);font-size:clamp(1.4rem,4vw,2rem);margin:0;color:var(--gold)}
-.hint{position:absolute;bottom:1.5rem;left:0;right:0;font-size:.9rem;color:var(--ink);opacity:.8;z-index:2}
-
-/* message */
-.message{max-width:34rem;margin:0 auto;padding:6rem 1.5rem 4rem;text-align:center}
-.message p{font-family:var(--serif);font-size:clamp(1.35rem,3.6vw,1.75rem);line-height:1.65;margin:0 0 1.8rem}
-.message .sign{font-family:var(--hand);font-size:2.4rem;color:var(--apricot);margin:2.5rem 0 0}
-
-/* gallery */
-.gallery{padding:3rem 1.25rem 6rem;background:linear-gradient(180deg,var(--night),var(--plum))}
-.gallery h2{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(1.8rem,5vw,2.6rem);text-align:center;margin:0 0 .4rem}
-.gallery .sub{text-align:center;margin:0 0 3rem;color:#d9c4e6;font-size:.95rem}
-.wall{max-width:62rem;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:2.4rem 1.6rem}
-.polaroid{background:var(--paper);color:var(--ink);padding:.7rem .7rem 1rem;border-radius:3px;box-shadow:0 14px 30px rgba(0,0,0,.35);
-  transform:rotate(var(--r));transition:transform .25s ease;position:relative}
-.polaroid:nth-child(1){--r:-3deg}.polaroid:nth-child(2){--r:2deg}.polaroid:nth-child(3){--r:-1.5deg}
-.polaroid:nth-child(4){--r:3deg}.polaroid:nth-child(5){--r:-2.5deg}.polaroid:nth-child(6){--r:1.5deg}
-.polaroid:hover{transform:rotate(0) scale(1.03)}
-.polaroid::before{content:"";position:absolute;top:-12px;left:50%;width:70px;height:22px;transform:translateX(-50%) rotate(-3deg);background:rgba(244,163,122,.65)}
-.frame{display:grid;place-items:center;aspect-ratio:1;background:linear-gradient(160deg,#f9d9bd,#f2b6b6);cursor:pointer;overflow:hidden;border:0;padding:0;width:100%;color:var(--ink);font:inherit}
-.frame img{width:100%;height:100%;object-fit:cover;display:block}
-.frame span{font-size:.9rem;text-align:center;padding:1rem}
-.frame .plus{display:block;font-family:var(--serif);font-size:2.6rem;line-height:1}
-.cap{font-family:var(--hand);font-size:1.5rem;text-align:center;margin:.7rem 0 0;min-height:2rem;outline-offset:2px}
-.cap:empty::before{content:attr(data-ph);opacity:.45}
-.reset-note{text-align:center;margin-top:3rem;color:#d9c4e6;font-size:.85rem}
-
-footer{text-align:center;padding:3rem 1.5rem 4rem;background:var(--plum);font-family:var(--hand);font-size:1.8rem;color:var(--gold)}
-@media (prefers-reduced-motion:reduce){.sun{animation:none}html{scroll-behavior:auto}.polaroid{transition:none}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Farewell, Diana</title>
+  <meta name="description" content="Aesthetic farewell card for Diana">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;1,600&family=Sacramento&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div class="grain"></div>
 
-<header class="hero">
-  <div class="sun" aria-hidden="true"></div>
-  <div>
-    <h1>Happy farewell, my favorite coworker 🥺</h1>
-    <p>with love, from diana</p>
-  </div>
-  <a class="hint" href="#pesan" style="color:#3a2250;text-decoration:none">scroll ke bawah ↓</a>
-</header>
+  <main>
+    <section class="hero" id="top">
+      <div class="sun" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <p class="eyebrow">A little note for</p>
+        <h1>My Favorite<br><em>Coworker</em></h1>
+        <p class="hero-name">Diana <span>♡</span></p>
+      </div>
 
-<section class="message" id="pesan">
-  <p>Thank you for all the memories, all the laughs, and all the support.</p>
-  <p>Good luck for your new chapter at Solaria. I know you’re gonna shine there.</p>
-  <p>Don’t be a stranger, ya! See you soon,</p>
-  <div class="sign">diana</div>
-</section>
+      <div class="polaroid polaroid-one" data-reveal>
+        <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=900&q=85" alt="Teman-teman sedang tertawa bersama">
+        <span>little moments</span>
+      </div>
 
-<section class="gallery" aria-labelledby="g-title">
-  <h2 id="g-title">Our little memories</h2>
-  <p class="sub">Ketuk kotak foto untuk menambahkan fotomu, lalu ketuk tulisan di bawahnya untuk mengganti keterangan.</p>
-  <div class="wall" id="wall"></div>
-  <p class="reset-note">Foto yang ditambahkan hanya tampil di perangkat ini selama halaman terbuka.</p>
-</section>
+      <button class="scroll-cue" type="button" aria-label="Lihat ucapan" onclick="document.querySelector('#letter').scrollIntoView({behavior:'smooth'})">
+        <span>open my letter</span>
+        <i aria-hidden="true">↓</i>
+      </button>
+    </section>
 
-<footer>Solaria is lucky to have you ☀️</footer>
+    <section class="letter" id="letter">
+      <div class="letter-inner">
+        <p class="section-label" data-reveal>Dear Diana,</p>
+        <article class="message" data-reveal>
+          <p class="message-lead">Happy farewell,</p>
+          <h2>my favorite coworker <span>🥺</span></h2>
+          <div class="copy">
+            <p>Thank you for all the memories, all the laughs, and all the support.</p>
+            <p>Good luck for your new chapter at <strong>Solaria</strong>. I know you're gonna shine there.</p>
+            <p>Don't be a stranger, ya! See you soon, Diana.</p>
+          </div>
+          <p class="signature">with love ♡</p>
+        </article>
 
-<script>
-(function(){
-  var caps=["the office days","lunch breaks","our laughs","team moments","late-night work","one more memory"];
-  var wall=document.getElementById("wall");
-  caps.forEach(function(c){
-    var card=document.createElement("figure");
-    card.className="polaroid";card.style.margin="0";
-    var btn=document.createElement("button");
-    btn.type="button";btn.className="frame";btn.setAttribute("aria-label","Tambah foto");
-    btn.innerHTML='<span><span class="plus">+</span>tambah foto</span>';
-    var inp=document.createElement("input");
-    inp.type="file";inp.accept="image/*";inp.hidden=true;
-    btn.addEventListener("click",function(){inp.click()});
-    inp.addEventListener("change",function(){
-      var f=inp.files&&inp.files[0];if(!f)return;
-      var r=new FileReader();
-      r.onload=function(){
-        btn.innerHTML="";
-        var im=new Image();im.src=r.result;im.alt=c;btn.appendChild(im);
-      };
-      r.readAsDataURL(f);
-    });
-    var cap=document.createElement("figcaption");
-    cap.className="cap";cap.contentEditable="true";cap.textContent=c;cap.setAttribute("data-ph","tulis keterangan");
-    card.appendChild(btn);card.appendChild(inp);card.appendChild(cap);
-    wall.appendChild(card);
-  });
-  var hero=document.querySelector(".hero");
-  for(var i=0;i<28;i++){
-    var s=document.createElement("i");s.className="star";
-    s.style.left=Math.random()*100+"%";s.style.top=Math.random()*45+"%";
-    s.style.opacity=(.25+Math.random()*.6).toFixed(2);
-    hero.appendChild(s);
-  }
-})();
-</script>
+        <figure class="quote-photo" data-reveal>
+          <img src="https://images.unsplash.com/photo-1527525443983-6e60c75fff46?auto=format&fit=crop&w=1200&q=85" alt="Momen kebersamaan yang hangat">
+          <figcaption>“The best people leave a little sparkle wherever they go.”</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="memories">
+      <header data-reveal>
+        <p class="section-label">Our favorite</p>
+        <h2>tiny moments</h2>
+      </header>
+
+      <div class="gallery">
+        <figure class="photo-card card-one" data-reveal>
+          <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=900&q=85" alt="Kenangan bersama sahabat">
+          <figcaption>laughs that stay</figcaption>
+        </figure>
+        <figure class="photo-card card-two" data-reveal>
+          <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=900&q=85" alt="Suasana kebersamaan yang ceria">
+          <figcaption>all the good times</figcaption>
+        </figure>
+        <figure class="photo-card card-three" data-reveal>
+          <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=900&q=85" alt="Persahabatan yang hangat">
+          <figcaption>see you soon</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <footer>
+      <p>Farewell is not the end</p>
+      <h2>It's a beautiful <em>see you later.</em></h2>
+      <button id="heartButton" type="button" aria-label="Kirim cinta">
+        <span>Send your biggest hug</span>
+        <b>♡</b>
+      </button>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
 </body>
 </html>
